@@ -1,0 +1,13 @@
+image-container {
+    max-width: 100%;
+    width: 15px;
+    height: auto;
+    box-shadow: 10px 10px 15px;
+}
+
+.center-text {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 100%;
+}
